@@ -1,0 +1,211 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  --page-bg: #f7f8fa;
+  --text: #222;
+  --heading: #1a1a1a;
+  --text-secondary: #444;
+  --text-muted: #666;
+  --text-faint: #888;
+  --separator: #aaa;
+  --link: #0b57d0;
+  --link-hover: #714b00;
+  --attention: #c62828;
+  --border: #e6e8eb;
+  --figure-bg: #fff;
+  --badge-bg: #0b57d0;
+  --badge-review: #7a5af8;
+  --badge-text: #fff;
+  --control-bg: #fff;
+  --control-hover: rgba(37, 99, 235, 0.08);
+  --icon-filter: brightness(0) saturate(100%) invert(35%);
+  --icon-hover-filter: brightness(0) saturate(100%) invert(32%) sepia(98%) saturate(1500%) hue-rotate(200deg);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #1e2028;
+  --text: #dadbdf;
+  --heading: #eeeff0;
+  --text-secondary: #c7c9d0;
+  --text-muted: #aaadb7;
+  --text-faint: #969aa6;
+  --separator: #858995;
+  --link: #5cb8f2;
+  --link-hover: #ffb81c;
+  --attention: #ff8a80;
+  --border: #3a3d49;
+  --figure-bg: #f3f3f3;
+  --badge-review: #8f74ff;
+  --control-bg: #292b36;
+  --control-hover: #343744;
+  --icon-filter: brightness(0) saturate(100%) invert(88%);
+  --icon-hover-filter: brightness(0) saturate(100%) invert(70%) sepia(52%) saturate(1106%) hue-rotate(166deg);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", Arial, sans-serif;
+  background: var(--page-bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1, h2, h3, strong { color: var(--heading); }
+
+a { color: var(--link); text-decoration: none; transition: color .2s ease; }
+a:hover { color: var(--link-hover); }
+
+/* Layout */
+.container {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 16px;
+  gap: 28px;
+}
+
+/* Sidebar */
+.sidebar {
+  position: sticky;
+  top: 20px;
+  align-self: start;
+  padding: 20px 12px;
+  text-align: center;
+}
+
+.avatar {
+  width: 128px;
+  height: 176px;
+  border-radius: 50% / 38%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+  margin: 0 auto 16px;
+}
+
+.sidebar h1 { margin: 0 0 4px; font-size: 27px; font-weight: 600; line-height: 1.2; }
+.sidebar .zh-name { margin: 0 0 10px; color: var(--text-muted); font-size: 15px; }
+.subtitle { color: var(--text-muted); margin: 0 0 12px; font-size: 15px; }
+
+.social-icons { display: flex; justify-content: center; gap: 6px; margin-top: 12px; flex-wrap: wrap; }
+.icon-btn {
+  width: 40px; height: 40px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 10px; transition: all .18s ease;
+}
+.icon-btn { color: var(--text-muted); }
+.icon-btn svg { width: 20px; height: 20px; }
+.icon-btn:hover { transform: scale(1.12); background: var(--control-hover); }
+.icon-btn:hover { color: var(--link); }
+
+.theme-toggle {
+  margin: 14px auto 0;
+  padding: 7px 12px;
+  display: inline-flex; align-items: center; gap: 7px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--control-bg);
+  color: var(--text);
+  font: inherit; font-size: 13px; font-weight: 600; line-height: 1;
+  cursor: pointer;
+}
+.theme-toggle:hover { background: var(--control-hover); }
+
+/* Sections */
+section { padding: 14px 28px; margin-bottom: 6px; }
+h2 {
+  margin-top: 0;
+  font-size: 24px; font-weight: 600; line-height: 1.2;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 10px;
+}
+ul { padding-left: 20px; }
+li { margin-bottom: 6px; }
+
+.announcement, .announcement strong { color: var(--attention); }
+
+/* Experience */
+.exp-item { margin: 0 0 14px; }
+.exp-head { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.exp-date { font-weight: 600; min-width: 150px; }
+.exp-org { font-weight: 600; color: var(--heading); }
+.exp-detail { color: var(--text-secondary); font-size: 15px; margin: 2px 0 0; }
+@media (min-width: 761px) { .exp-detail { padding-left: 160px; } }
+
+/* Publications */
+.pub-card {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 26px;
+  margin-bottom: 26px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+.pub-card:last-child { border-bottom: none; margin-bottom: 0; }
+.pub-thumb-link { position: relative; display: block; width: 340px; }
+.pub-thumb-box {
+  width: 340px; height: 190px;
+  display: flex; align-items: center; justify-content: center;
+  padding: 8px;
+  background: var(--figure-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.pub-image { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.pub-badge {
+  position: absolute; top: 10px; left: 10px;
+  background: var(--badge-bg); color: var(--badge-text);
+  font-size: 12px; font-weight: 600;
+  padding: 5px 10px; border-radius: 999px;
+}
+.pub-text h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; line-height: 1.35; }
+.authors { margin: 4px 0 6px; font-size: 15px; }
+.my-name { font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.venue { margin: 4px 0 8px; color: var(--text-secondary); font-weight: 600; font-size: 15px; }
+.highlight { color: var(--attention); }
+.desc { margin: 6px 0 10px; color: var(--text-secondary); font-size: 15px; }
+.pub-links a { margin-right: 14px; font-size: 15px; }
+.note { margin-top: 6px; font-size: 13px; color: var(--text-faint); }
+
+/* Under review */
+.review-list { list-style: none; padding-left: 0; }
+.review-list li {
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--badge-review);
+  border-radius: 8px;
+}
+.review-tag {
+  display: inline-block;
+  background: var(--badge-review); color: #fff;
+  font-size: 12px; font-weight: 600;
+  padding: 2px 9px; border-radius: 999px;
+  margin-right: 8px;
+}
+.review-topic { font-weight: 600; color: var(--heading); }
+.review-desc { display: block; margin-top: 4px; color: var(--text-secondary); font-size: 15px; }
+
+/* Education */
+.edu-row { display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; font-size: 16px; }
+.edu-date { font-weight: 600; }
+.edu-degree { color: var(--text-secondary); }
+
+footer { text-align: center; color: var(--text-faint); font-size: 13px; padding: 10px 0 24px; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Mobile */
+@media (max-width: 760px) {
+  .container { grid-template-columns: 1fr; padding: 16px 10px; gap: 0; }
+  .sidebar { position: static; }
+  section { padding: 12px 10px; }
+  .pub-card { grid-template-columns: 1fr; gap: 14px; }
+  .pub-thumb-link, .pub-thumb-box { width: 100%; }
+  .pub-thumb-box { height: 210px; }
+}

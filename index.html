@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xinyao Liu - Homepage</title>
+  <meta name="description" content="Xinyao Liu — Trustworthy Medical AI and Large Model Safety.">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- ============ Sidebar ============ -->
+    <aside class="sidebar">
+      <img src="assets/avatar.jpg" alt="Xinyao Liu" class="avatar">
+      <h1>Xinyao Liu</h1>
+      <p class="subtitle">B.Eng. in BME<br>Dalian University of Technology</p>
+      <p class="subtitle">Visiting Student<br>Westlake University</p>
+
+      <div class="social-icons">
+        <a href="mailto:xinyao.liu266@outlook.com" class="icon-btn" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+        </a>
+        <a href="https://github.com/KK266299" target="_blank" class="icon-btn" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <!-- 有 Google Scholar 后把 href 换成你的主页链接，再去掉注释
+        <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" class="icon-btn" title="Google Scholar">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 9.6 0 9.6 12 0l12 9.6h-5.2a7 7 0 0 0-13.6 0zM12 24a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/></svg>
+        </a> -->
+        <a href="assets/cv/CV_Xinyao_Liu.pdf" target="_blank" class="icon-btn" title="CV">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+        </a>
+      </div>
+
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+        <span class="theme-toggle-label">Dark mode</span>
+      </button>
+    </aside>
+
+    <!-- ============ Main ============ -->
+    <main>
+      <section id="about">
+        <h2>👨‍🎓 About Me</h2>
+        <p>
+          I am a senior undergraduate student at <a href="https://www.dlut.edu.cn/" target="_blank">Dalian University of Technology</a>,
+          majoring in Biomedical Engineering (2022 – 2026). I am currently a Visiting Student at
+          <a href="https://en.westlake.edu.cn/" target="_blank">Westlake University</a>, advised by
+          <a href="https://scholar.google.com/citations?user=vAIECxgAAAAJ&hl=en" target="_blank">Prof. Yefeng Zheng</a>
+          (IEEE Fellow, AIMBE Fellow). Previously, I was a research intern in the
+          <a href="https://www.cbeis.zju.edu.cn/" target="_blank">College of Biomedical Engineering &amp; Instrument Science, Zhejiang University</a>,
+          working with <strong>Prof. Dan Wu</strong>.
+        </p>
+        <p>
+          My research focuses on <strong>Trustworthy Medical AI</strong> and <strong>Large Model Safety</strong>:
+          making medical AI systems — from imaging models to medical foundation models and embodied agents —
+          secure, reliable, and respectful of data ownership before they reach the clinic.
+        </p>
+      </section>
+
+      <section id="research">
+        <h2>✨ Research Interests</h2>
+        <ul>
+          <li><strong>Trustworthy Medical AI:</strong> protecting medical data from unauthorized model training (e.g., unlearnable examples for 3D medical volumes), and building robust, reliable medical image analysis.</li>
+          <li><strong>Safety of Medical Foundation Models:</strong> identifying and mitigating safety risks of large language / multimodal models in high-stakes clinical scenarios.</li>
+          <li><strong>Data Protection for Embodied AI:</strong> safeguarding datasets used to train Vision-Language-Action (VLA) models against unauthorized exploitation.</li>
+        </ul>
+      </section>
+
+      <section id="news">
+        <h2>🔥 News</h2>
+        <ul>
+          <li><strong>2026.11</strong> 📝 Two papers submitted to <strong>CVPR 2027</strong> (VLA data protection &amp; medical image analysis).</li>
+          <li><strong>2026.06</strong> 🧠 Poster presented at <strong>OHBM 2026</strong>: automated brain age and developmental delay detection from clinical 2D infant MRI.</li>
+          <li><strong>2026.05</strong> 🎉🎉 <strong>VoxShield</strong> is accepted to <strong>MICCAI 2026</strong> as an <span class="announcement"><strong>Early Accept</strong></span>!</li>
+          <li><strong>2025.10</strong> Joined <a href="https://en.westlake.edu.cn/" target="_blank">Westlake University</a> as a visiting student, advised by Prof. Yefeng Zheng.</li>
+          <li><strong>2024.12</strong> 🏅 Awarded the <strong>National Scholarship</strong> (China's highest undergraduate honor).</li>
+          <li><strong>2024.07</strong> Started research internship at Zhejiang University with Prof. Dan Wu.</li>
+        </ul>
+      </section>
+
+      <section id="publications">
+        <h2>📝 Publications</h2>
+
+        <div class="pub-card">
+          <a href="assets/papers/VoxShield_MICCAI2026.pdf" target="_blank" class="pub-thumb-link">
+            <span class="pub-badge">MICCAI 2026</span>
+            <span class="pub-thumb-box">
+              <img src="assets/publications/voxshield.png" alt="VoxShield" class="pub-image">
+            </span>
+          </a>
+          <div class="pub-text">
+            <h3>VoxShield: Protecting 3D Medical Datasets from Unauthorized Training via Frequency-Aware Inter-Slice Disruption</h3>
+            <p class="authors"><span class="my-name">Xinyao Liu</span>, Zhipeng Deng†, Wenhan Jiang, Haolin Wang, Xun Lin, Yafei Ou, Yefeng Zheng†</p>
+            <p class="venue">MICCAI 2026 <span class="highlight">(Early Accept)</span></p>
+            <p class="desc">The first unlearnable-example framework that targets the inter-slice continuity prior of 3D segmentation networks, reducing victim DSC from 80.0% to ~0% on BraTS19 and from 88.6% to 6.8% on FLARE21 under an imperceptible budget (ε = 4/255).</p>
+            <div class="pub-links">
+              <a href="assets/papers/VoxShield_MICCAI2026.pdf" target="_blank">Paper</a>
+              <a href="https://github.com/KK266299/VoxShield" target="_blank">Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pub-card">
+          <a href="assets/papers/OHBM2026_poster.pdf" target="_blank" class="pub-thumb-link">
+            <span class="pub-badge">OHBM 2026</span>
+            <span class="pub-thumb-box">
+              <img src="assets/publications/ohbm.png" alt="Brain age prediction" class="pub-image">
+            </span>
+          </a>
+          <div class="pub-text">
+            <h3>Automated Brain Age and Developmental Delay Detection from Clinical 2D Infant MRI</h3>
+            <!-- TODO: 核对作者顺序并把自己的名字放进去（海报上的作者列表里没有你的名字） -->
+            <p class="authors">Siting Xiong, Susanne Jauhiainen, Sami Äyrämö, Xin Fan, Yun Peng, Huanjie Li†</p>
+            <p class="venue">OHBM 2026, Poster Presentation</p>
+            <p class="desc">A fully automated feature-extraction pipeline for routine clinical 2D infant MRI (2,893 infants, 0–24 months), achieving brain-age MAE of 1.16 months and detecting developmental delay via predicted age difference.</p>
+            <div class="pub-links">
+              <a href="assets/papers/OHBM2026_poster.pdf" target="_blank">Poster</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="under-review">
+        <h2>🔬 Under Review</h2>
+        <ul class="review-list">
+          <li>
+            <span class="review-tag">CVPR 2027</span><span class="review-topic">Data Protection for Vision-Language-Action Models</span>
+            <span class="review-desc">Protecting embodied-AI demonstration data from unauthorized VLA model training.</span>
+          </li>
+          <li>
+            <span class="review-tag">CVPR 2027</span><span class="review-topic">Medical Image Analysis</span>
+            <span class="review-desc">A new method for trustworthy medical image processing.</span>
+          </li>
+          <li>
+            <span class="review-tag">IEEE TMI</span><span class="review-topic">Safety of Medical Large Models</span>
+            <span class="review-desc">Evaluating and improving the safety of large models deployed in medical scenarios.</span>
+          </li>
+        </ul>
+        <p class="note">Details will be released after the review process.</p>
+      </section>
+
+      <section id="experience">
+        <h2>💼 Research Experience</h2>
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-date">2025.10 – Present</span>
+            <span class="exp-org">Westlake University</span>
+            <span>Visiting Student, advised by <a href="https://scholar.google.com/citations?user=vAIECxgAAAAJ&hl=en" target="_blank">Prof. Yefeng Zheng</a> (IEEE Fellow, AIMBE Fellow)</span>
+          </div>
+          <p class="exp-detail">Medical data protection, medical large-model safety, VLA data protection. Hangzhou, China.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-date">2024.07 – 2025.06</span>
+            <span class="exp-org">Zhejiang University</span>
+            <span>Research Intern, College of Biomedical Engineering &amp; Instrument Science, advised by Prof. Dan Wu</span>
+          </div>
+          <p class="exp-detail">Fetal brain development under prenatal depression (dHCP sMRI/DWI), brain-age modeling. Hangzhou, China.</p>
+        </div>
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-date">2024.01 – 2025.03</span>
+            <span class="exp-org">Dalian University of Technology</span>
+            <span>Research Intern, advised by Prof. Huanjie Li</span>
+          </div>
+          <p class="exp-detail">Infant brain developmental trajectories from 2,249 clinical MRI scans (national-level innovation program). Dalian, China.</p>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>🎓 Education</h2>
+        <div class="edu-row">
+          <span class="edu-date">2022.09 – 2026.06</span>
+          <span class="exp-org">Dalian University of Technology</span>
+          <span class="edu-degree">B.Eng. in Biomedical Engineering · GPA 3.90/5 · Rank 1/52</span>
+        </div>
+      </section>
+
+      <section id="honors">
+        <h2>🏆 Honors &amp; Awards</h2>
+        <ul>
+          <li><strong>National Scholarship</strong>, Ministry of Education of China, 2023–2024</li>
+          <li><strong>Second Prize</strong>, the 9th National Student BME Innovation Design Competition, 2023–2024</li>
+          <li>Learning Excellence Award, Dalian University of Technology, 2022–2023 &amp; 2023–2024</li>
+          <li>Technology Innovation Award &amp; Ethic Award, Dalian University of Technology, 2023–2024</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>✉️ Contact</h2>
+        <p>Email: <a href="mailto:xinyao.liu266@outlook.com">xinyao.liu266@outlook.com</a></p>
+        <p>GitHub: <a href="https://github.com/KK266299" target="_blank">github.com/KK266299</a></p>
+      </section>
+
+      <footer>© 2026 Xinyao Liu · Last updated: Dec 2026</footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      var root = document.documentElement;
+      function isDark() {
+        var t = root.getAttribute('data-theme');
+        return t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      }
+      function render() {
+        var d = isDark();
+        btn.querySelector('.theme-toggle-icon').textContent = d ? '☀️' : '🌙';
+        btn.querySelector('.theme-toggle-label').textContent = d ? 'Light mode' : 'Dark mode';
+      }
+      btn.addEventListener('click', function () {
+        var next = isDark() ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        render();
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>
